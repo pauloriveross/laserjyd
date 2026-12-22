@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laser JYD | Termos personalizados, grabado y corte láser</title>
+<meta name="description" content="Termos grabados con tu nombre o el logo de tu empresa, medalleros, llaveros y productos en MDF. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#000208">
+<meta property="og:title" content="Laser JYD: personalizamos tus ideas">
+<meta property="og:description" content="Termos personalizados, grabado y corte láser.">
+<meta property="og:image" content="assets/logo.jpg">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="barra">
+  <a href="#inicio"><img src="assets/logo-nombre.jpg" alt="Laser JYD" width="627" height="210"></a>
+  <nav aria-label="Secciones">
+    <a href="#termos">Termos</a>
+    <a href="#productos">Productos</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#comprar">Cómo comprar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn chico" data-wa="Hola Laser JYD, quiero cotizar un producto personalizado.">Cotizar</a>
+</header>
+
+<main>
+<section id="inicio" class="inicio">
+  <div class="texto">
+    <h1>Tu nombre o tu logo, grabado a láser</h1>
+    <p>En Laser JYD personalizamos termos para regalar, para ti o para todo tu equipo. También hacemos medalleros, llaveros y productos en MDF.</p>
+    <div class="botones">
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar un termo personalizado.">Cotizar por WhatsApp</a>
+      <a class="btn linea" href="#probador">Probar mi nombre</a>
+    </div>
+  </div>
+  <figure class="haz">
+    <img src="assets/secciontermos5.jpeg" alt="Termos negro y burdeo grabados con los nombres Nathalie y Andres" width="1268" height="1573" fetchpriority="high">
+  </figure>
+</section>
+
+<section id="termos">
+  <h2>Termos personalizados</h2>
+  <p class="intro">Un regalo con nombre propio o la imagen de tu empresa en algo que se usa todos los días.</p>
+
+  <div class="dos">
+    <article>
+      <img src="assets/secciontermos7.jpeg" alt="Termos azul y rosados grabados con nombres y mariposas" loading="lazy">
+      <h3>Para personas</h3>
+      <p>Nombres, dibujos, retratos a partir de una foto, tu equipo favorito o tus mascotas. Ideal para cumpleaños, parejas y familia.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar un termo personalizado para regalo.">Cotizar mi termo</a>
+    </article>
+    <article>
+      <img class="ancha" src="assets/secciontermos4.jpeg" alt="Cuatro termos de colores con el logo de una empresa" loading="lazy">
+      <h3>Para empresas</h3>
+      <p>Tu logo en termos para equipos, clientes y eventos. También podemos grabar nombres o un código QR.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar termos con el logo de mi empresa. Cantidad aproximada: ">Cotizar para mi empresa</a>
+    </article>
+  </div>
+
+  <div class="carrusel" tabindex="0" aria-label="Más termos grabados, desliza para ver">
+    <img src="assets/secciontermos.jpeg" alt="Termos negros con logos de empresas y código QR" loading="lazy">
+    <img src="assets/secciontermos3.jpeg" alt="Termo azul con un retrato grabado" loading="lazy">
+    <img src="assets/secciontermos2.jpeg" alt="Termo blanco con gatos grabados" loading="lazy">
+    <img src="assets/secciontermos6.jpeg" alt="Termo negro con escudo de fútbol y nombre" loading="lazy">
+  </div>
+
+  <div id="probador" class="probador">
+    <div class="escena">
+      <svg viewBox="0 0 200 420" role="img" aria-label="Vista de referencia del termo con tu texto">
+        <defs>
+          <linearGradient id="brillo" x1="0" x2="1">
+            <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".3" stop-color="#fff" stop-opacity=".22"/>
+            <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/>
+          </linearGradient>
+        </defs>
+        <path id="cuerpo" d="M50 78h100v312q0 20-20 20H70q-20 0-20-20z" fill="#15171c"/>
+        <path id="tapa" d="M52 18q0-10 10-10h76q10 0 10 10v55H52z" fill="#15171c"/>
+        <rect x="50" y="73" width="100" height="7" fill="#c9d2dc"/>
+        <path d="M50 78h100v312q0 20-20 20H70q-20 0-20-20zM52 18q0-10 10-10h76q10 0 10 10v55H52z" fill="url(#brillo)"/>
+        <text id="grabado" transform="translate(100 242) rotate(-90)" text-anchor="middle" dominant-baseline="central">Tu nombre</text>
+      </svg>
+    </div>
+    <form id="form">
+      <h3>Prueba tu nombre</h3>
+      <label for="nombre">Nombre o texto</label>
+      <input id="nombre" maxlength="18" placeholder="Ej: Emilia" autocomplete="off">
+      <fieldset><legend>Color del termo</legend><div class="colores">
+        <label><input type="radio" name="color" value="Negro" data-hex="#15171c" checked><span style="--c:#15171c">Negro</span></label>
+        <label><input type="radio" name="color" value="Azul" data-hex="#2b2a9c"><span style="--c:#2b2a9c">Azul</span></label>
+        <label><input type="radio" name="color" value="Burdeo" data-hex="#7c1f2b"><span style="--c:#7c1f2b">Burdeo</span></label>
+        <label><input type="radio" name="color" value="Rosado" data-hex="#e7a9b4"><span style="--c:#e7a9b4">Rosado</span></label>
+        <label><input type="radio" name="color" value="Blanco" data-hex="#e9e9e6"><span style="--c:#e9e9e6">Blanco</span></label>
+      </div></fieldset>
+      <fieldset><legend>Letra</legend><div class="opciones">
+        <label><input type="radio" name="letra" value="Manuscrita" checked><span>Manuscrita</span></label>
+        <label><input type="radio" name="letra" value="Moderna"><span>Moderna</span></label>
+      </div></fieldset>
+      <button class="btn" type="submit">Cotizar este termo</button>
+      <small>Vista de referencia. Los colores y modelos disponibles se confirman al cotizar.</small>
+    </form>
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <div class="productos">
+    <article>
+      <img src="assets/secciontermos5.jpeg" alt="Termos con nombre grabado" loading="lazy">
+      <h3>Termos</h3><p>Con nombre, diseño o logo.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar termos personalizados.">Cotizar termos</a>
+    </article>
+    <article>
+      <img class="ancha" src="assets/seccionmedalleros.jpeg" alt="Medallero blanco con el nombre Pastora" loading="lazy">
+      <h3>Medalleros</h3><p>Con el nombre del deportista, para lucir cada logro. También medallas para campeonatos.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar un medallero o medallas.">Cotizar medalleros</a>
+    </article>
+    <article>
+      <img src="assets/seccionllaveros.jpeg" alt="Llavero de madera con forma de volante y nombre grabado" loading="lazy">
+      <h3>Llaveros</h3><p>Con la forma, el nombre o el logo que quieras.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar llaveros personalizados.">Cotizar llaveros</a>
+    </article>
+    <article>
+      <img class="ancha" src="assets/cuadrospersonalizados.jpeg" alt="Cuadro de recuerdo de nacimiento con letras en MDF" loading="lazy">
+      <h3>MDF</h3><p>Cuadros de recuerdo, letreros, calendarios y souvenirs.</p>
+      <a class="btn" data-wa="Hola Laser JYD, quiero cotizar un producto en MDF.">Cotizar en MDF</a>
+    </article>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="dos">
+    <article>
+      <img src="assets/seccionmedallas.jpeg" alt="Medallas personalizadas junto a un trofeo" loading="lazy">
+      <h3>Grabado láser personalizado</h3>
+      <p>Nombres, fechas, frases, logos y dibujos sobre termos, madera, acrílico, metal, cuero y más.</p>
+    </article>
+    <article>
+      <img src="assets/grabadospersonalizados.jpeg" alt="Letrero cortado con forma ornamental para matrimonio" loading="lazy">
+      <h3>Corte láser personalizado</h3>
+      <p>Figuras, letras y piezas con la forma que necesitas, por unidad o en cantidad.</p>
+    </article>
+  </div>
+  <a class="btn" data-wa="Hola Laser JYD, tengo una idea de grabado o corte y quiero cotizarla: ">Cotizar mi idea</a>
+</section>
+
+<section id="galeria">
+  <h2>Trabajos reales</h2>
+  <p class="intro">Toca una foto para verla en grande.</p>
+  <div class="galeria">
+    <button><img src="assets/secciontermos3.jpeg" alt="Termo con retrato grabado" loading="lazy"></button>
+    <button><img src="assets/grabadospersonalizados2.jpeg" alt="Placa musical de madera con una rosa" loading="lazy"></button>
+    <button><img src="assets/seccionrecuerdos.jpeg" alt="Recuerdo de baby shower pintado" loading="lazy"></button>
+    <button><img src="assets/secciontermos7.jpeg" alt="Termos con nombres" loading="lazy"></button>
+    <button><img src="assets/cuadrospersonalizados.jpeg" alt="Cuadro de recuerdo de nacimiento" loading="lazy"></button>
+    <button><img src="assets/grabadospersonalizados3.jpeg" alt="Calendario perpetuo de madera grabado" loading="lazy"></button>
+    <button><img src="assets/seccionrecuerdos2.jpeg" alt="Souvenir de primer año en bolsa de organza" loading="lazy"></button>
+    <button><img src="assets/secciontermos2.jpeg" alt="Termo blanco con gatos" loading="lazy"></button>
+    <button><img src="assets/seccionmedallas.jpeg" alt="Medallas de campeonato" loading="lazy"></button>
+    <button><img src="assets/seccionmedalleros.jpeg" alt="Medallero con nombre" loading="lazy"></button>
+    <button><img src="assets/secciontermos6.jpeg" alt="Termo con escudo y nombre" loading="lazy"></button>
+    <button><img src="assets/grabadospersonalizados.jpeg" alt="Letrero para matrimonio" loading="lazy"></button>
+  </div>
+  <dialog id="visor"><img alt=""><form method="dialog"><button class="btn linea">Cerrar</button></form></dialog>
+</section>
+
+<section id="comprar">
+  <h2>Cómo comprar</h2>
+  <ol class="pasos">
+    <li><h3>Escríbenos</h3><p>Cuéntanos por WhatsApp qué producto quieres y cuántas unidades.</p></li>
+    <li><h3>Envía tu idea</h3><p>Mándanos el nombre, frase, foto o logo. Si no tienes diseño, te ayudamos.</p></li>
+    <li><h3>Aprueba el diseño</h3><p>Revisas cómo quedará y confirmas el precio antes de que grabemos.</p></li>
+    <li><h3>Recibe tu pedido</h3><p>Coordinamos contigo la entrega o el envío.</p></li>
+  </ol>
+  <a class="btn" data-wa="Hola Laser JYD, quiero hacer un pedido.">Empezar mi pedido</a>
+</section>
+
+<section id="contacto">
+  <img src="assets/logo.jpg" alt="Laser JYD, personalizamos tus ideas: grabado láser, corte láser y productos personalizados" width="1254" height="1254" loading="lazy">
+  <h2>Hablemos de tu pedido</h2>
+  <p class="intro">Escríbenos con tu idea y te respondemos con la cotización.</p>
+  <a class="btn grande" data-wa="Hola Laser JYD, quiero una cotización.">Escribir por WhatsApp</a>
+  <div class="redes">
+    <a class="btn linea" data-red="instagram">Instagram</a>
+    <a class="btn linea" data-red="facebook">Facebook</a>
+    <a class="btn linea" data-red="tiktok">TikTok</a>
+  </div>
+</section>
+</main>
+
+<footer>Laser JYD. Personalizamos tus ideas.</footer>
+<a class="flotante btn" data-wa="Hola Laser JYD, quiero cotizar.">Cotizar por WhatsApp</a>
+<p id="aviso" role="status"></p>
+<script src="script.js"></script>
+</body>
+</html>
