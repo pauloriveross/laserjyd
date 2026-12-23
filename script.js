@@ -1,12 +1,3 @@
-// ====== EDITA SOLO ESTO ======
-const WHATSAPP = "";  // tu número con código de país, sin + ni espacios. Ej: "569XXXXXXXX"
-const REDES = {
-  instagram: "",      // ej: "https://www.instagram.com/tu_usuario"
-  facebook: "",
-  tiktok: ""
-};
-// =============================
-
 const aviso = document.getElementById("aviso");
 let reloj;
 function avisar(texto) {
@@ -22,39 +13,9 @@ function enlazar(a, url, falta) {
   else a.addEventListener("click", (e) => { e.preventDefault(); avisar(falta); });
 }
 document.querySelectorAll("[data-wa]").forEach((a) =>
-  enlazar(a, WHATSAPP && urlWa(a.dataset.wa), "Falta configurar el número de WhatsApp en script.js"));
+  enlazar(a, WHATSAPP && urlWa(a.dataset.wa), "Falta configurar el número de WhatsApp en config.js"));
 document.querySelectorAll("[data-red]").forEach((a) =>
-  enlazar(a, REDES[a.dataset.red], "Falta agregar el enlace de esta red en script.js"));
-
-// Probador de termos
-const form = document.getElementById("form");
-const nombre = document.getElementById("nombre");
-const grabado = document.getElementById("grabado");
-
-function pintar() {
-  const color = form.querySelector("[name=color]:checked");
-  const letra = form.querySelector("[name=letra]:checked").value;
-  document.getElementById("cuerpo").setAttribute("fill", color.dataset.hex);
-  document.getElementById("tapa").setAttribute("fill", color.dataset.hex);
-  grabado.textContent = nombre.value.trim() || "Tu nombre";
-  grabado.classList.toggle("moderna", letra === "Moderna");
-  grabado.classList.toggle("oscuro", color.value === "Blanco" || color.value === "Rosado");
-  // ajusta el tamaño para que el texto nunca se salga del termo
-  grabado.style.fontSize = "44px";
-  const largo = grabado.getComputedTextLength();
-  if (largo > 260) grabado.style.fontSize = (44 * 260) / largo + "px";
-}
-form.addEventListener("input", pintar);
-document.fonts.ready.then(pintar);
-
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
-  if (!WHATSAPP) return avisar("Falta configurar el número de WhatsApp en script.js");
-  const color = form.querySelector("[name=color]:checked").value;
-  const letra = form.querySelector("[name=letra]:checked").value;
-  const texto = nombre.value.trim() || "(por definir)";
-  window.open(urlWa(`Hola Laser JYD, quiero cotizar un termo.\nTexto: ${texto}\nColor: ${color}\nLetra: ${letra}`), "_blank", "noopener");
-});
+  enlazar(a, REDES[a.dataset.red], "Falta agregar el enlace de esta red en config.js"));
 
 // Galería en grande
 const visor = document.getElementById("visor");
@@ -62,7 +23,7 @@ document.querySelectorAll(".galeria button").forEach((b) =>
   b.addEventListener("click", () => {
     const foto = b.querySelector("img");
     const grande = visor.querySelector("img");
-    grande.src = foto.src;
+    grande.src = foto.srcset.split(",").pop().trim().split(" ")[0]; // la versión grande
     grande.alt = foto.alt;
     visor.showModal();
   }));
